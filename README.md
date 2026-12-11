@@ -17,7 +17,7 @@ I architect and deploy applied artificial intelligence, deterministic multi-agen
 
 ### 🚀 Featured Projects
 
-- **[Nina, multi-agent sales assistant](https://github.com/iurinoe/nina-case-study):** built in n8n with the OpenAI API (10 agents, 24 tools), run in production from July to October 2026. [Interactive case study](https://portfolio-nina-lyart.vercel.app).
+- **[Nina, multi-agent sales assistant](https://github.com/iurinoe/nina-case-study):** built in n8n with the OpenAI API (10 agents, 24 tools), run in production from July to October 2026. [Interactive case study](https://nina.frame-code.com).
 - **[GTM RAG Agent](https://github.com/iurinoe/gtm-rag-agent):** qualifies B2B accounts against a sales playbook with RAG, citations and evals (TypeScript, pgvector). Portfolio project with fictional data.
 - **[Multi-agent financial advisor](https://github.com/iurinoe/fiap-intelligent-multi-agents):** MBA project at FIAP (Python).
 

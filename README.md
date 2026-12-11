@@ -28,4 +28,4 @@ I architect and deploy applied artificial intelligence, deterministic multi-agen
 - 🌐 **Portfolio & Studio:** [frame-code.com](https://frame-code.com)
 - 💼 **LinkedIn:** [linkedin.com/in/iurinoetzold](https://www.linkedin.com/in/iurinoetzold/)
 - ✉️ **Direct Email:** [iuri@frame-code.com](mailto:iuri@frame-code.com)
-- 📱 **WhatsApp:** [+55 (54) 99685-5638](https://wa.me/5554996855638)
+- 📱 **WhatsApp:** [+39 352 296 6888](https://wa.me/393522966888)

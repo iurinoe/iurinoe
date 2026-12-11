@@ -18,7 +18,7 @@ I architect and deploy applied artificial intelligence, deterministic multi-agen
 ### 🌍 Background & International Footprint
 
 - 🎓 **Academic:** MBA in Data Science & Artificial Intelligence (FIAP).
-- ✈️ **Relocation:** Moving to Italy in December 2026 🇮🇹.
+- ✈️ **Location:** Based in Italy, authorized to work in Italy 🇮🇹.
 - 💼 **Engagement:** Available for international Forward Deployed Engineering, AI consulting, and technical architecture partnerships across North America, Europe, and Brazil.
 
 ---
